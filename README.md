@@ -4,10 +4,6 @@
 
 This Tableau dashboard analyzes Airbnb listing data to provide insights into pricing, bedroom distribution, zip code performance, and revenue trends.
 
-## Dashboard
-
-![Dashboard](dashboard.png)
-
 ## Features
 
 - Average Price per Bedroom
@@ -33,7 +29,7 @@ This Tableau dashboard analyzes Airbnb listing data to provide insights into pri
 ```
 Airbnb-Tableau-Dashboard/
 ├── Dashboard.twbx
-├── Dataset.xlsx
+├── Dashboard.png
 └── README.md
 ```
 GitHub: https://github.com/manish-joshi-7
