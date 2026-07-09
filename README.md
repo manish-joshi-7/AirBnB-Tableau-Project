@@ -28,7 +28,7 @@ This Tableau dashboard analyzes Airbnb listing data to provide insights into pri
 
 ```
 Airbnb-Tableau-Dashboard/
-├── Dashboard.twbx
+├── Tableau_Project.twbx
 ├── Dashboard.png
 └── README.md
 ```
