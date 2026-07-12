@@ -32,4 +32,3 @@ Airbnb-Tableau-Dashboard/
 ├── Dashboard.png
 └── README.md
 ```
-GitHub: https://github.com/manish-joshi-7
